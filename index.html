@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#050508" />
+  <title>My love for you will never diminish. ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage" aria-label="Starry Portrait Animation">
+    <canvas id="starCanvas"></canvas>
+
+    <header class="title-wrap" aria-live="polite">
+      <h1 id="typewriterText" class="typewriter-text"></h1>
+    </header>
+
+    <footer class="controls-wrap">
+      <p id="bottomText" class="bottom-text" aria-live="polite"></p>
+      <p class="hint-text" id="hintText">Touch or move to ripple the stars</p>
+      <div class="btn-group">
+        <button id="replayBtn" class="glass-btn" type="button" aria-label="Replay animation">
+          <span class="btn-icon" aria-hidden="true">↻</span>
+          <span>Replay</span>
+        </button>
+        <button id="toggleBtn" class="glass-btn" type="button" aria-label="Scatter or form portrait">
+          <span class="btn-icon" aria-hidden="true">✦</span>
+          <span id="toggleLabel">Scatter</span>
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <script src="portrait-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
